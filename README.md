@@ -1,8 +1,8 @@
-# 📄 RAG Document Q&A System
+# RAG Document Q&A System
 
 ### AI-Powered PDF Question Answering using Retrieval-Augmented Generation
 
-## 📌 Project Overview
+##  Project Overview
 
 The **RAG Document Q&A System** is an AI-powered application that allows users to upload PDF documents and ask questions based on their content. It combines Retrieval-Augmented Generation (RAG), semantic search, keyword-based retrieval and Generative AI to provide relevant, context-aware answers.
 
@@ -12,7 +12,7 @@ A hybrid retrieval mechanism combines semantic and keyword-based search results.
 
 The application provides an interactive interface using Streamlit.
 
-## 🎯 Objectives
+##  Objectives
 
 - Develop an AI-powered document question-answering system.
 - Extract and preprocess information from PDF documents.
@@ -23,7 +23,7 @@ The application provides an interactive interface using Streamlit.
 - Evaluate retrieval performance using Hit@K metrics.
 - Develop an interactive Streamlit application.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -39,7 +39,7 @@ The application provides an interactive interface using Streamlit.
 | Ngrok | Public application access |
 | Pandas & NumPy | Data processing and evaluation |
 
-## ⚙️ System Architecture
+##  System Architecture
 
 ```mermaid
 flowchart TD
@@ -58,7 +58,7 @@ flowchart TD
     L --> M[Streamlit Interface]
 ```
 
-## 🔍 Methodology
+##  Methodology
 
 ### 1. PDF Text Extraction
 Users upload PDF documents, and text is extracted from individual pages using PyPDF.
@@ -87,7 +87,7 @@ The retrieval system is evaluated using Hit Rate, Hit@3 and Hit@5 metrics to mea
 ### 9. Streamlit Application
 A user-friendly interface allows users to upload documents, enter questions and view AI-generated answers.
 
-## ✨ Key Features
+##  Key Features
 
 - PDF document upload and processing.
 - Automatic text extraction and preprocessing.
@@ -100,7 +100,7 @@ A user-friendly interface allows users to upload documents, enter questions and 
 - Retrieval performance evaluation.
 - Interactive Streamlit interface.
 
-## 📊 Evaluation Metrics
+##  Evaluation Metrics
 
 The retrieval system uses the following evaluation metrics:
 
@@ -112,7 +112,7 @@ The retrieval system uses the following evaluation metrics:
 
 These metrics help evaluate the effectiveness of the hybrid retrieval mechanism.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 RAG-Document-QA-System/
@@ -129,7 +129,7 @@ RAG-Document-QA-System/
     └── answer_generation.png
 ```
 
-## 🚀 Installation and Execution
+##  Installation and Execution
 
 ### Step 1: Clone the Repository
 
@@ -161,7 +161,7 @@ streamlit run app.py
 
 The Streamlit application will open in your browser.
 
-## 💡 Expected Output
+##  Expected Output
 
 1. Upload a PDF document through the Streamlit interface.
 2. The system extracts and processes the document content.
@@ -170,7 +170,7 @@ The Streamlit application will open in your browser.
 5. Gemini AI generates an answer using the retrieved context.
 6. The answer is displayed through the Streamlit interface.
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - Support for multiple PDF documents.
 - Conversation history and follow-up questions.
@@ -180,11 +180,11 @@ The Streamlit application will open in your browser.
 - Deployment through a cloud hosting platform.
 - Multilingual document question answering.
 
-## 🏁 Conclusion
+##  Conclusion
 
 The RAG Document Q&A System demonstrates the integration of semantic search, keyword-based retrieval and Generative AI to build an intelligent document question-answering application. By combining FAISS and BM25 through hybrid retrieval, the system improves the identification of relevant document information. Gemini AI uses the retrieved context to generate meaningful answers, while Streamlit provides an interactive interface for users. This project demonstrates the practical application of Retrieval-Augmented Generation in document understanding and information retrieval.
 
-## 👩‍💻 Author
+##  Author
 
 **MYMOON RAKSHANA S**
 
@@ -192,4 +192,5 @@ GitHub: [@mymoon02git](https://github.com/mymoon02git)
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star!
+
+
