@@ -1,0 +1,10 @@
+streamlit
+pypdf
+sentence-transformers
+faiss-cpu
+rank-bm25
+google-generativeai
+numpy
+pandas
+python-dotenv
+pyngrok
